@@ -1,0 +1,41 @@
+# dependencies
+node_modules/
+
+# build
+dist/
+coverage/
+.nyc_output/
+
+# logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# env files
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs/editors
+.vscode/
+.idea/
+
+# misc
+*.tsbuildinfo
+
+# MongoDB Memory Server cache
+node_modules/.cache/mongodb-memory-server/
+.cache/mongodb-memory-server/
+
+# Test artifacts
+test-results/
+.coverage/
+jest-*.json
